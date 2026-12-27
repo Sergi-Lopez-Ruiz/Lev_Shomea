@@ -24,6 +24,10 @@ A Lorena, Nico, Gabriel, Elisa y Mateo.
 
 A Alex, Marta y Guillem.
 
+A Alberto, Meli, Benji y Nico.
+
+A Gisela, Jon, Unax, Oriol y Bastian.
+
 A todos mis amigos de Esplugues de Llobregat, Erlangen y Candás (que sigue molando más).
 
 Y a todos los que alguna vez habéis empezado a contarme algo y, en un momento dado, os habéis encontrado escuchando una cosa que me pasó a mí.
@@ -39,3 +43,15 @@ En este quería daros las gracias por una en concreto.
 **Por todas las veces que me habéis dejado terminar una frase.**
 
 Voy a ver si consigo devolveros el favor.
+
+Y a ti, Papá, gracias por meterme en esta película tan loca. Sobre todo, por el reparto.
+
+Eso sí, hay una cosa que llevo tiempo queriendo preguntarte.
+
+—Papá, si esto es un diálogo, ¿cómo es que siempre hablo yo?
+
+—Hijo, en el primer libro me pediste que te aguantara el cubata.
+
+—¿Y?
+
+—Que aquí sigo, con el vaso en la mano, esperando a que me dejes meter baza.
