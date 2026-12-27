@@ -4,6 +4,13 @@
 
 [Leer los agradecimientos](docs/es/0-agradecimientos.md)
 
+## Vistas previas
+
+- [Cambios del manuscrito](https://github.com/Sergi-Lopez-Ruiz/Lev_Shomea/actions/workflows/pustaka.yml)
+- [Cambios del motor editorial](https://github.com/Sergi-Lopez-Ruiz/Pustaka/actions/workflows/rebuild.yml)
+
+Abre la última ejecución correcta y descarga `Lev_Shomea-preview`. Los PDF y EPUB están en la carpeta `downloads` del archivo ZIP.
+
 ## Edición en español
 
 El manuscrito vive en `docs/es/`. El prólogo llevará el nombre `00-prologo.md` y los capítulos empezarán por `01-`.
