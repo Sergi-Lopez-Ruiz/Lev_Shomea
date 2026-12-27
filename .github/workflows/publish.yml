@@ -1,0 +1,13 @@
+name: Publicar Lev Shoméa
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  discussions: write
+  pages: write
+  id-token: write
+
+jobs:
+  publish:
+    uses: Sergi-Lopez-Ruiz/Pustaka/.github/workflows/publish.yml@main

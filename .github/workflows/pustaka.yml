@@ -1,0 +1,16 @@
+name: Rebuild Lev_Shomea with Pustaka
+on:
+  push:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lev_shomea:
+    uses: Sergi-Lopez-Ruiz/Pustaka/.github/workflows/edition.yml@main
+    with:
+      book: Sergi-Lopez-Ruiz/Lev_Shomea
+      name: Lev_Shomea

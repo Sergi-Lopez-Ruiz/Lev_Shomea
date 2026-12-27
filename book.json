@@ -1,0 +1,57 @@
+{
+  "version": "v0.1.0",
+  "title": "¿Lev Shoméa? ¡Aguántame el cubata!",
+  "subtitle": "Un corazón que escucha",
+  "repo_url": "https://github.com/Sergi-Lopez-Ruiz/Lev_Shomea",
+  "default_language": "es",
+  "languages": [
+    "es"
+  ],
+  "edition_prefix": "Lev_Shomea_AEC",
+  "chapter_groups": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      89
+    ],
+    [
+      6,
+      90,
+      98
+    ],
+    [
+      7,
+      99,
+      99
+    ]
+  ],
+  "license": "Todos los derechos reservados",
+  "license_url": "https://github.com/Sergi-Lopez-Ruiz/Lev_Shomea/blob/main/LICENSE.md",
+  "discussion_marker": "lev-shomea-chapter",
+  "landing_link": "Leer en español",
+  "presentation": {
+    "es": {
+      "brand_title": "¿Lev Shoméa?",
+      "brand_subtitle": "¡Aguántame el cubata!",
+      "subtitle": "Un corazón que escucha",
+      "about_text": "Salomón pidió un corazón que escucha. Yo he tenido que aprender hebreo para enterarme de lo que Raquel llevaba años diciéndome en castellano.",
+      "unfinished": "Manuscrito en preparación.",
+      "original": "Leer el original en español",
+      "home_title": "Un corazón que escucha",
+      "home_description": "Salomón pidió un corazón que escucha. Yo he tenido que aprender hebreo para enterarme de lo que Raquel llevaba años diciéndome en castellano.",
+      "parts": [
+        "Aprender a escuchar"
+      ]
+    }
+  }
+}
