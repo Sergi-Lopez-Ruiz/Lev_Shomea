@@ -22,6 +22,11 @@
     [
       1,
       1,
+      5
+    ],
+    [
+      2,
+      6,
       89
     ],
     [
@@ -50,7 +55,8 @@
       "home_title": "Un corazón que escucha",
       "home_description": "Salomón pidió un corazón que escucha. Yo he tenido que aprender hebreo para enterarme de lo que Raquel llevaba años diciéndome en castellano.",
       "parts": [
-        "Aprender a escuchar"
+        "Aprender a escuchar",
+        "El precio de escuchar"
       ]
     }
   }
